@@ -637,6 +637,22 @@ desarrollar todo el formulario me tomó  al rededor de 40 a 50 min. Ya luego cua
 
 
 
+### Qué se agregó
+
+- Se enlazó `js/main.js` en `index.html`, `paginas/reservas.html` y `paginas/tarifas.html`.
+- En `main.js` se definieron constantes con las tarifas por hora, medio día y día completo para bicicletas urbanas, de montaña y eléctricas.
+- Se creó una tabla con las tarifas y una cotización de ejemplo para dos bicicletas eléctricas por medio día. El script imprime en consola el mensaje de carga, la tabla y el total de la cotización: **$140.000 COP**.
+
+### Cómo se probó
+
+- Se solicitaron las tres páginas y `js/main.js` al servidor local; cada recurso respondió con estado **HTTP 200**.
+- Se revisó que las tres páginas referencien `main.js`.
+- Se ejecutó el contenido de `main.js` con Node.js y se verificó la impresión del mensaje `Rueda Libre JS v0.1 cargado`, las tres filas de tarifas y la cotización con total `140.000`.
+
+### Capturas de DevTools
+
+Las capturas fueron agregadas en la ruta del proyecto ./img/capturas con sus respectivos nombres descriptivos (captura_consola.png - captura_network_index.png - captura_network_reservas.png - captura_network_tarifas.png)
+
 
 
 
